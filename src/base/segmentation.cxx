@@ -372,7 +372,7 @@ Segmentation::get_structure_name (size_t index)
     if (d_ptr->m_rtss) {
         return d_ptr->m_rtss->get_structure_name (index);
     }
-    return 0;
+    return "";
 }
 
 void 
